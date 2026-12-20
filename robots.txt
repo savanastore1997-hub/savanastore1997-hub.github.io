@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://savanastore1997-hub.github.io/sitemap.xml
